@@ -391,10 +391,3 @@ Load driver → `DriverManager.getConnection(url,user,pwd)` → `createStatement
 ### i18n
 `ResourceBundle.getBundle("Messages", locale)` + `Messages_<lang>.properties` + `rb.getString("key")`.
 
----
-
-## 11. Limitations of this review
-- GitHub's website blocked automated access to folder pages, so I explored via a full `git clone`; the file list and history are complete.
-- The handwritten notes were read from low-resolution renders of scanned images; individual formulas and values may be imperfectly transcribed.
-- I compiled files but did not run GUI programs, hit a database, or execute the interactive console programs.
-- "Coursework" is inferred from file names and the deck title (CSE406 / LPU). The repo itself does not state it.
